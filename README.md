@@ -47,6 +47,7 @@
 
 *   [+] [**secrep**](https://github.com/Fyyre/secrep) — Rebuilding sections in unpacked binaries.
 *   [+] [**sxscomp**](https://github.com/Fyyre/sxscomp) — Compares the component store of two Windows installations.
+*   [+] [**pdb2header**](https://github.com/Fyyre/pdb2header) — Microsoft PDB files into a single, clean, compilable C header.
 *   [+] [**grok-chat-saver**](https://github.com/Fyyre/grok-chat-saver) — Save complete Grok chats as markdown.
 
 ---
